@@ -1,0 +1,10 @@
+SITE DE SUBESTAÇÕES
+
+Abra esta pasta no VS Code e abra o arquivo index.html.
+
+Para visualizar:
+- Clique duas vezes no index.html; ou
+- Instale a extensão Live Server no VS Code e clique em "Open with Live Server".
+
+A Subestação SE -3150K - 01 está cadastrada.
+As demais posições podem ser preenchidas posteriormente.
