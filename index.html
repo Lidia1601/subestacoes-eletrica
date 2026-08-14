@@ -4,12 +4,12 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <meta name="theme-color" content="#ffffff">
-<title>Subestações | Elétrica</title>
+<title>SEs | Elétrica</title>
 
 <style>
 *{box-sizing:border-box;margin:0;padding:0}
 :root{
-  --azul:#0066ff;
+  --azul:#2c5b03;
   --azul-escuro:#14213d;
   --texto:#172033;
   --cinza:#667085;
@@ -101,23 +101,6 @@ main{width:min(1000px,92%);margin:46px auto 80px}
   border:1px solid var(--linha);object-fit:cover;
 }
 .hidden{display:none!important}
-.qr-box{
-  margin:34px auto 0;max-width:360px;background:#fff;border:1px solid var(--linha);
-  border-radius:14px;padding:20px;text-align:center
-}
-.qr-box h3{font-size:16px;margin-bottom:7px}
-.qr-box p{font-size:13px;color:var(--cinza);line-height:1.5;margin-bottom:14px}
-.qr-url{display:flex;gap:8px}
-.qr-url input{
-  min-width:0;flex:1;height:42px;border:1px solid #d9dfe8;border-radius:9px;
-  padding:0 11px;font-size:12px;outline:none
-}
-.qr-url button{
-  height:42px;border:0;border-radius:9px;background:var(--azul);color:#fff;
-  padding:0 14px;font-weight:700;cursor:pointer
-}
-#qrcode{display:flex;justify-content:center;align-items:center;min-height:190px;margin:10px 0}
-#qrcode img{width:180px;height:180px}
 @media(max-width:700px){
   header{height:62px}
   .logo{font-size:18px}
@@ -138,6 +121,7 @@ main{width:min(1000px,92%);margin:46px auto 80px}
   .equip-grid{grid-template-columns:1fr}
   .tabs{margin-bottom:20px}
 }
+.station.hidden { display: none !important; }
 </style>
 </head>
 
@@ -149,20 +133,21 @@ main{width:min(1000px,92%);margin:46px auto 80px}
 
 <main>
   <section class="hero">
-    <h1><span class="raio">ϟ</span>SUBESTAÇÕES</h1>
+    <h1><span class="raio">ϟ</span>SUBESTAÇÕES PORTO NORTE</h1>
     <p>Informações técnicas e operacionais</p>
   </section>
 
   <div class="search">
     <span class="search-icon">⌕</span>
-    <input id="search" type="search" placeholder="Buscar subestação..." autocomplete="off">
+    <div class="search-hint">Digite letras ou números, por exemplo: TR-315k-01, MC-005 ou CUB.2</div>
+<input id="search" type="search" placeholder="Buscar subestação..." autocomplete="off" placeholder="buscar equipamento, corredor ou localização" autocomplete="off" autocapitalize="none" spellcheck="false">
   </div>
 
   <section class="list" id="list">
 
     <article class="station">
       <div class="station-head">
-        <h2>Subestação SE -3150K - 01</h2><span class="arrow">⌄</span>
+        <h2>SE-3150K-01</h2><span class="arrow">⌄</span>
       </div>
 
       <div class="content">
@@ -173,7 +158,7 @@ main{width:min(1000px,92%);margin:46px auto 80px}
         </div>
 
         <div class="panel active" id="se3150-mapa">
-          <h3 class="section-title">SE-3150</h3>
+          <div class="station-head"><h2>SE-315K-01</h2><span class="arrow">⌄</span></div>
           <div class="table">
             <div class="row"><span>TR-315K-01</span><span>MC-005 COL.3</span></div>
             <div class="row"><span>TR-315K-01</span><span>MC-005 COL.4</span></div>
@@ -208,40 +193,30 @@ main{width:min(1000px,92%);margin:46px auto 80px}
     </article>
 
     <article class="station">
-      <div class="station-head"><h2>SUBESTAÇÃO II</h2><span class="arrow">⌄</span></div>
+      <div class="station-head"><h2>SE-315K-02</h2><span class="arrow">⌄</span></div>
       <div class="content"><p>Informações da Subestação II.</p></div>
     </article>
 
     <article class="station">
-      <div class="station-head"><h2>SUBESTAÇÃO III</h2><span class="arrow">⌄</span></div>
+      <div class="station-head"><h2>SE-315K-03</h2><span class="arrow">⌄</span></div>
       <div class="content"><p>Informações da Subestação III.</p></div>
     </article>
 
     <article class="station">
-      <div class="station-head"><h2>SUBESTAÇÃO IV</h2><span class="arrow">⌄</span></div>
+      <div class="station-head"><h2>SE-315K-04</h2><span class="arrow">⌄</span></div>
       <div class="content"><p>Informações da Subestação IV.</p></div>
     </article>
 
     <article class="station">
-      <div class="station-head"><h2>SUBESTAÇÃO V</h2><span class="arrow">⌄</span></div>
+      <div class="station-head"><h2>SE-315K-05</h2><span class="arrow">⌄</span></div>
       <div class="content"><p>Informações da Subestação V.</p></div>
     </article>
 
     <article class="station">
-      <div class="station-head"><h2>SUBESTAÇÃO VI</h2><span class="arrow">⌄</span></div>
+      <div class="station-head"><h2>SE-315K-06</h2><span class="arrow">⌄</span></div>
       <div class="content"><p>Informações da Subestação VI.</p></div>
     </article>
 
-  </section>
-
-  <section class="qr-box">
-    <h3>QR Code do site</h3>
-    <p>Depois que o site estiver hospedado, coloque aqui o endereço público para gerar o QR Code que será colocado na placa ou equipamento.</p>
-    <div id="qrcode"></div>
-    <div class="qr-url">
-      <input id="qrUrl" value="https://SEU-ENDERECO-AQUI.com" aria-label="Endereço do site">
-      <button id="gerarQr">Gerar</button>
-    </div>
   </section>
 </main>
 
@@ -268,27 +243,150 @@ document.querySelectorAll(".tabs").forEach(tabs=>{
   });
 });
 
-document.getElementById("search").addEventListener("input",e=>{
-  const term=e.target.value.trim().toLowerCase();
-  document.querySelectorAll(".station").forEach(station=>{
-    const name=station.querySelector("h2").textContent.toLowerCase();
-    station.classList.toggle("hidden", term && !name.includes(term));
-  });
+document.addEventListener("DOMContentLoaded", function () {
+  const campo = document.getElementById("search");
+  const stations = Array.from(document.querySelectorAll(".station"));
+
+  function normalizar(texto) {
+    return String(texto || "")
+      .toLowerCase()
+      .normalize("NFD")
+      .replace(/[\u0300-\u036f]/g, "")
+      .replace(/[^a-z0-9]/g, ""); // aceita letras minúsculas/maiúsculas e números
+  }
+
+  // Guarda a estrutura original das subestações.
+  const original = stations.map(station => ({
+    station,
+    content: station.querySelector(".content")
+      ? station.querySelector(".content").innerHTML
+      : ""
+  }));
+
+  function mostrarTudo() {
+    original.forEach(item => {
+      item.station.style.display = "";
+      const content = item.station.querySelector(".content");
+      if (content) content.innerHTML = item.content;
+      item.station.classList.remove("open");
+    });
+  }
+
+  function pesquisar() {
+    const termo = normalizar(campo.value);
+
+    if (!termo) {
+      mostrarTudo();
+      return;
+    }
+
+    original.forEach(item => {
+      const station = item.station;
+      const content = station.querySelector(".content");
+
+      // Primeiro restaura o conteúdo original para cada nova pesquisa.
+      if (content) content.innerHTML = item.content;
+
+      const textoEstacao = normalizar(station.querySelector(".station-head")?.innerText);
+      const textoCompleto = normalizar(station.innerText);
+      const encontrouNaEstacao = textoEstacao.includes(termo);
+      const encontrouNoConteudo = textoCompleto.includes(termo);
+
+      if (!encontrouNoConteudo) {
+        station.style.display = "none";
+        station.classList.remove("open");
+        return;
+      }
+
+      station.style.display = "block";
+      station.classList.add("open");
+
+      // Se a busca foi pelo nome da subestação, mostra a subestação inteira.
+      if (encontrouNaEstacao) return;
+
+      // Se a busca foi por equipamento/código, filtra linhas e elementos
+      // para deixar visível somente o que corresponde à pesquisa.
+      if (content) {
+        const elementos = content.querySelectorAll(".row, .panel, .tabs, .section-title, h3, h4, p, .station-photo-final");
+
+        elementos.forEach(el => {
+          // Não esconda containers principais; tratamos .row e textos específicos.
+          if (el.classList.contains("row")) {
+            const txt = normalizar(el.innerText);
+            el.style.display = txt.includes(termo) ? "" : "none";
+          }
+        });
+
+        // Mantém visível o painel que contém uma linha encontrada.
+        content.querySelectorAll(".panel").forEach(panel => {
+          const temResultado = Array.from(panel.querySelectorAll(".row"))
+            .some(row => row.style.display !== "none");
+
+          if (panel.querySelectorAll(".row").length > 0) {
+            panel.style.display = temResultado ? "" : "none";
+          }
+        });
+
+        // Esconde abas que não têm resultado quando possível.
+        content.querySelectorAll(".tab").forEach(tab => {
+          const panel = document.getElementById(tab.dataset.panel);
+          if (panel && panel.style.display === "none") {
+            tab.style.display = "none";
+          } else {
+            tab.style.display = "";
+          }
+        });
+      }
+    });
+  }
+
+  campo.addEventListener("input", pesquisar);
+  pesquisar();
 });
-// QR Code: biblioteca carregada somente para a geração do QR.
-const qrScript=document.createElement("script");
-qrScript.src="https://cdnjs.cloudflare.com/ajax/libs/qrcodejs/1.0.0/qrcode.min.js";
-qrScript.onload=()=>{
-  const box=document.getElementById("qrcode");
-  const gerar=()=>{
-    const url=document.getElementById("qrUrl").value.trim();
-    box.innerHTML="";
-    if(url) new QRCode(box,{text:url,width:180,height:180,correctLevel:QRCode.CorrectLevel.M});
-  };
-  document.getElementById("gerarQr").addEventListener("click",gerar);
-  gerar();
-};
-document.head.appendChild(qrScript);
+</script>
+
+
+<script>
+(function () {
+  function iniciarBusca() {
+    var campo = document.getElementById("search");
+    var lista = document.querySelectorAll(".station");
+
+    if (!campo || !lista.length) return;
+
+    function limpar(valor) {
+      return (valor || "")
+        .toLowerCase()
+        .normalize("NFD")
+        .replace(/[\u0300-\u036f]/g, "")
+        .replace(/[^a-z0-9]/g, ""); // aceita letras minúsculas/maiúsculas e números
+    }
+
+    campo.oninput = function () {
+      var termo = limpar(campo.value);
+
+      for (var i = 0; i < lista.length; i++) {
+        var station = lista[i];
+        var texto = limpar(station.innerText || station.textContent);
+        var encontrou = !termo || texto.indexOf(termo) !== -1;
+
+        station.style.display = encontrou ? "block" : "none";
+
+        if (encontrou && termo) {
+          station.classList.add("open");
+        } else {
+          station.classList.remove("open");
+        }
+      }
+    };
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", iniciarBusca);
+  } else {
+    iniciarBusca();
+  }
+})();
 </script>
 
 </body>
